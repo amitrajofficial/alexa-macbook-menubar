@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+
+# Created in ~/.alexa-menubar by the installer. Never commit a copy.
+node_modules/
+cookie.json
+token.json
+former-data.json
+config.json
+helper.js
+package.json
+package-lock.json
