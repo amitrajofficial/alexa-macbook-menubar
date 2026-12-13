@@ -25,7 +25,7 @@ The menu icon shows how many lights are on.
 ## Install
 
 ```bash
-git clone https://github.com/amit-springboard/alexa-macbook-menubar.git
+git clone https://github.com/amitrajofficial/alexa-macbook-menubar.git
 cd alexa-macbook-menubar
 bash install-alexa-menubar.sh
 ```

@@ -10,6 +10,6 @@ This app stores an Amazon session cookie and can turn your Alexa devices on and 
 
 ## Reporting a problem
 
-If you find a way this app exposes the Amazon session, accepts commands from another machine, or leaks credentials into the log, open a [private security advisory](https://github.com/amit-springboard/alexa-macbook-menubar/security/advisories/new) on this repository. Describe the issue without attaching your `~/.alexa-menubar` folder.
+If you find a way this app exposes the Amazon session, accepts commands from another machine, or leaks credentials into the log, open a [private security advisory](https://github.com/amitrajofficial/alexa-macbook-menubar/security/advisories/new) on this repository. Describe the issue without attaching your `~/.alexa-menubar` folder.
 
 For a bug that does not expose credentials, use a normal GitHub issue.
